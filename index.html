@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+  <title>Sổ Quản Lý Quỹ Lớp 9B (1999 - 2023) - Quảng Minh II</title>
+  <meta name="description" content="Minh bạch tài chính, gắn kết tình bạn Lớp 9B (1999 - 2023) - Quảng Minh II">
+  <meta property="og:title" content="Sổ Quản Lý Quỹ Lớp 9B (1999 - 2023)">
+  <meta property="og:description" content="Minh bạch tài chính, gắn kết tình bạn 9B - Quảng Minh II">
+  <meta property="og:image" content="logo.png">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <meta name="theme-color" content="#0f766e">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    #splash {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: #f8fafc;
+      z-index: 10;
+      transition: opacity 0.35s ease;
+    }
+    #splash.hide {
+      opacity: 0;
+      pointer-events: none;
+    }
+    #splash img {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      box-shadow: 0 10px 25px rgba(15, 118, 110, 0.18);
+    }
+    #splash .title {
+      font-size: 16px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    #splash .sub {
+      font-size: 12px;
+      color: #64748b;
+    }
+    iframe#appFrame {
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      border: 0;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div id="splash">
+    <img src="logo.png" alt="Logo Lớp 9B">
+    <div class="title">Sổ Quỹ Lớp 9B (1999 - 2023)</div>
+    <div class="sub">Đang mở sổ quỹ lớp...</div>
+  </div>
+
+  <!-- Nếu sau này đổi link Web App mới, bạn chỉ cần thay link trong thuộc tính src bên dưới -->
+  <iframe
+    id="appFrame"
+    src="https://script.google.com/macros/s/AKfycbwsjY1CPQq11l8uBVHpXUPJTgcS0nQ3lrDd2StVLNU6z9lgQMfnVMjDlumo_9k0K068/exec"
+    allow="clipboard-write"
+    onload="document.getElementById('splash').classList.add('hide')"
+  ></iframe>
+
+  <script>
+    setTimeout(function () {
+      var sp = document.getElementById('splash');
+      if (sp) sp.classList.add('hide');
+    }, 4500);
+  </script>
+</body>
+</html>
